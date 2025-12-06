@@ -1,0 +1,6 @@
+package RAM_PKG;
+
+parameter MEM_DEPTH = 256; 
+parameter ADDR_SIZE =  8;
+
+endpackage

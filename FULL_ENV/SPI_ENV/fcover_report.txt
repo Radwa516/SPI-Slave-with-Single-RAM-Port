@@ -1,0 +1,168 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /SPI_COVERAGE_COLLECTOR_PKG
+=== Design Unit: work.SPI_COVERAGE_COLLECTOR_PKG
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    93.75%
+        Coverpoints/Crosses          4        na        na        na
+            Covergroup Bins         22        20         2    90.90%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /SPI_COVERAGE_COLLECTOR_PKG/SPI_COVERAGE_COLLECTOR/CovCode 
+                                                       93.75%        100          -    Uncovered            
+    covered/total bins:                                    20         22          -                      
+    missing/total bins:                                     2         22          -                      
+    % Hit:                                             90.90%        100          -                      
+    Coverpoint rx_data                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint SS_n                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross SS_MOSI                                      75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+ Covergroup instance \/SPI_COVERAGE_COLLECTOR_PKG::SPI_COVERAGE_COLLECTOR::CovCode  
+                                                       93.75%        100          -    Uncovered            
+    covered/total bins:                                    20         22          -                      
+    missing/total bins:                                     2         22          -                      
+    % Hit:                                             90.90%        100          -                      
+    Coverpoint rx_data                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_addr                                  28258          1          -    Covered              
+        bin write_data                                  22149          1          -    Covered              
+        bin read_addr                                   31724          1          -    Covered              
+        bin read_data                                   24710          1          -    Covered              
+        bin write_trans                                   885          1          -    Covered              
+        bin read_trans                                   1467          1          -    Covered              
+    Coverpoint SS_n                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin normal_op                                    5000          1          -    Covered              
+        bin read_data_op                                 1535          1          -    Covered              
+        bin SS_n_0                                      93770          1          -    Covered              
+        bin SS_n_1                                      13071          1          -    Covered              
+    Coverpoint MOSI                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_addr_trans                            25232          1          -    Covered              
+        bin write_data_trans                             9764          1          -    Covered              
+        bin read_addr_trans                              9823          1          -    Covered              
+        bin read_data_trans                             24554          1          -    Covered              
+    Cross SS_MOSI                                      75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <SS_n_0,read_data_trans>                20546          1          -    Covered              
+            bin <SS_n_0,write_data_trans>                9764          1          -    Covered              
+            bin <SS_n_0,read_addr_trans>                 9823          1          -    Covered              
+            bin <SS_n_0,write_addr_trans>               21170          1          -    Covered              
+            bin <read_data_op,read_data_trans>            761          1          -    Covered              
+            bin <normal_op,write_addr_trans>             2511          1          -    Covered              
+            bin <normal_op,write_data_trans>                0          1          1    ZERO                 
+            bin <normal_op,read_addr_trans>                 0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin invalid_comb_5                   2489                     -    Occurred             
+            illegal_bin invalid_comb_4                      0                     -    ZERO                 
+            illegal_bin invalid_comb_3                      0                     -    ZERO                 
+            illegal_bin invalid_comb_2                    774                     -    Occurred             
+            illegal_bin invalid_comb_1                   8070                     -    Occurred             
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /SPI_COVERAGE_COLLECTOR_PKG/SPI_COVERAGE_COLLECTOR/CovCode 
+                                                       93.75%        100          -    Uncovered            
+    covered/total bins:                                    20         22          -                      
+    missing/total bins:                                     2         22          -                      
+    % Hit:                                             90.90%        100          -                      
+    Coverpoint rx_data                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint SS_n                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Coverpoint MOSI                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+    Cross SS_MOSI                                      75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+ Covergroup instance \/SPI_COVERAGE_COLLECTOR_PKG::SPI_COVERAGE_COLLECTOR::CovCode  
+                                                       93.75%        100          -    Uncovered            
+    covered/total bins:                                    20         22          -                      
+    missing/total bins:                                     2         22          -                      
+    % Hit:                                             90.90%        100          -                      
+    Coverpoint rx_data                                100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_addr                                  28258          1          -    Covered              
+        bin write_data                                  22149          1          -    Covered              
+        bin read_addr                                   31724          1          -    Covered              
+        bin read_data                                   24710          1          -    Covered              
+        bin write_trans                                   885          1          -    Covered              
+        bin read_trans                                   1467          1          -    Covered              
+    Coverpoint SS_n                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin normal_op                                    5000          1          -    Covered              
+        bin read_data_op                                 1535          1          -    Covered              
+        bin SS_n_0                                      93770          1          -    Covered              
+        bin SS_n_1                                      13071          1          -    Covered              
+    Coverpoint MOSI                                   100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin write_addr_trans                            25232          1          -    Covered              
+        bin write_data_trans                             9764          1          -    Covered              
+        bin read_addr_trans                              9823          1          -    Covered              
+        bin read_data_trans                             24554          1          -    Covered              
+    Cross SS_MOSI                                      75.00%        100          -    Uncovered            
+        covered/total bins:                                 6          8          -                      
+        missing/total bins:                                 2          8          -                      
+        % Hit:                                         75.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <SS_n_0,read_data_trans>                20546          1          -    Covered              
+            bin <SS_n_0,write_data_trans>                9764          1          -    Covered              
+            bin <SS_n_0,read_addr_trans>                 9823          1          -    Covered              
+            bin <SS_n_0,write_addr_trans>               21170          1          -    Covered              
+            bin <read_data_op,read_data_trans>            761          1          -    Covered              
+            bin <normal_op,write_addr_trans>             2511          1          -    Covered              
+            bin <normal_op,write_data_trans>                0          1          1    ZERO                 
+            bin <normal_op,read_addr_trans>                 0          1          1    ZERO                 
+        Illegal and Ignore Bins:
+            illegal_bin invalid_comb_5                   2489                     -    Occurred             
+            illegal_bin invalid_comb_4                      0                     -    ZERO                 
+            illegal_bin invalid_comb_3                      0                     -    ZERO                 
+            illegal_bin invalid_comb_2                    774                     -    Occurred             
+            illegal_bin invalid_comb_1                   8070                     -    Occurred             
+
+TOTAL COVERGROUP COVERAGE: 93.75%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 93.75%
+
